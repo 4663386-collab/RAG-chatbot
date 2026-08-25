@@ -1,0 +1,7 @@
+# Environment variables and local vector database
+.env
+chroma_db/
+
+# Python cache
+__pycache__/
+*.py[cod]
